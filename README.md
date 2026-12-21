@@ -1,6 +1,8 @@
 # Sundara Sky Mail
 
-[![make.fun](https://make.fun/badge/best-flight-game-20261220-1200/makefun-flight-game-20261221.svg?ref=tzrh51cg)](https://make.fun/bounty/best-flight-game-20261220-1200?ref=tzrh51cg)
+[![make.fun · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261220-1200/efrendi111094-crypto/makefun-flight-game-20261221/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261220-1200/efrendi111094-crypto/makefun-flight-game-20261221/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
 
 An original archipelago mail-plane flight game for the make.fun
 **best-flight-game-20261220-1200** bounty. Fly the post across six islands:
